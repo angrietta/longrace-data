@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-22T23:21Z",
+ "fetched_at": "2026-11-29T23:46Z",
  "indicators": [
   {
    "name": "gdp_per_capita_usd",
@@ -276,7 +276,7 @@
    "column": "gdp_per_capita",
    "unit": "usd_ppp",
    "unit_note": "international-$ in 2011 prices",
-   "rows": 20934,
+   "rows": 21133,
    "years": [
     1,
     2022
@@ -388,10 +388,10 @@
    "column": "daily_calories",
    "unit": "other",
    "unit_note": "kilocalories per day",
-   "rows": 10417,
+   "rows": 12287,
    "years": [
     1274,
-    2023
+    2024
    ],
    "url": "https://ourworldindata.org/grapher/daily-per-capita-caloric-supply"
   }

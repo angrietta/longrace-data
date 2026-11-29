@@ -11580,6 +11580,205 @@ LVA,Latvia,2019,25858.602
 LVA,Latvia,2020,25453.064
 LVA,Latvia,2021,26738.615
 LVA,Latvia,2022,27220.303
+MADDISON_EA,East Asia (Maddison),1820,911.1599
+MADDISON_EA,East Asia (Maddison),1830,846.0
+MADDISON_EA,East Asia (Maddison),1840,849.0
+MADDISON_EA,East Asia (Maddison),1850,899.65765
+MADDISON_EA,East Asia (Maddison),1870,993.6216
+MADDISON_EA,East Asia (Maddison),1890,1048.869
+MADDISON_EA,East Asia (Maddison),1900,1086.2826
+MADDISON_EA,East Asia (Maddison),1910,1056.0726
+MADDISON_EA,East Asia (Maddison),1920,1215.6156
+MADDISON_EA,East Asia (Maddison),1930,1296.0483
+MADDISON_EA,East Asia (Maddison),1940,1496.2766
+MADDISON_EA,East Asia (Maddison),1950,1109.4408
+MADDISON_EA,East Asia (Maddison),1960,1725.5217
+MADDISON_EA,East Asia (Maddison),1970,3030.772
+MADDISON_EA,East Asia (Maddison),1980,4191.3184
+MADDISON_EA,East Asia (Maddison),1990,6089.8413
+MADDISON_EA,East Asia (Maddison),2000,8152.877
+MADDISON_EA,East Asia (Maddison),2010,12862.345
+MADDISON_EA,East Asia (Maddison),2015,16298.285
+MADDISON_EA,East Asia (Maddison),2016,17048.79
+MADDISON_EA,East Asia (Maddison),2017,17909.393
+MADDISON_EA,East Asia (Maddison),2018,18785.072
+MADDISON_EA,East Asia (Maddison),2019,19580.744
+MADDISON_EA,East Asia (Maddison),2020,19749.514
+MADDISON_EA,East Asia (Maddison),2021,21157.305
+MADDISON_EA,East Asia (Maddison),2022,21728.52
+MADDISON_EE,Eastern Europe (Maddison),1820,1044.5385
+MADDISON_EE,Eastern Europe (Maddison),1850,1290.5618
+MADDISON_EE,Eastern Europe (Maddison),1870,1518.355
+MADDISON_EE,Eastern Europe (Maddison),1890,1582.6404
+MADDISON_EE,Eastern Europe (Maddison),1900,2015.9938
+MADDISON_EE,Eastern Europe (Maddison),1910,2240.678
+MADDISON_EE,Eastern Europe (Maddison),1920,1374.9872
+MADDISON_EE,Eastern Europe (Maddison),1930,2506.88
+MADDISON_EE,Eastern Europe (Maddison),1940,3216.907
+MADDISON_EE,Eastern Europe (Maddison),1950,4133.084
+MADDISON_EE,Eastern Europe (Maddison),1960,5865.5776
+MADDISON_EE,Eastern Europe (Maddison),1970,8330.067
+MADDISON_EE,Eastern Europe (Maddison),1980,9783.951
+MADDISON_EE,Eastern Europe (Maddison),1990,10091.273
+MADDISON_EE,Eastern Europe (Maddison),2000,8833.693
+MADDISON_EE,Eastern Europe (Maddison),2010,16320.271
+MADDISON_EE,Eastern Europe (Maddison),2015,18062.734
+MADDISON_EE,Eastern Europe (Maddison),2016,18301.775
+MADDISON_EE,Eastern Europe (Maddison),2017,18917.457
+MADDISON_EE,Eastern Europe (Maddison),2018,19560.426
+MADDISON_EE,Eastern Europe (Maddison),2019,20051.041
+MADDISON_EE,Eastern Europe (Maddison),2020,19578.574
+MADDISON_EE,Eastern Europe (Maddison),2021,20696.99
+MADDISON_EE,Eastern Europe (Maddison),2022,20656.266
+MADDISON_LA,Latin America (Maddison),1820,956.9071
+MADDISON_LA,Latin America (Maddison),1830,925.0
+MADDISON_LA,Latin America (Maddison),1840,1081.0
+MADDISON_LA,Latin America (Maddison),1850,1067.8584
+MADDISON_LA,Latin America (Maddison),1860,1588.0
+MADDISON_LA,Latin America (Maddison),1870,1292.8846
+MADDISON_LA,Latin America (Maddison),1880,1441.5989
+MADDISON_LA,Latin America (Maddison),1890,1672.813
+MADDISON_LA,Latin America (Maddison),1900,1713.7573
+MADDISON_LA,Latin America (Maddison),1910,2189.3704
+MADDISON_LA,Latin America (Maddison),1920,2332.3687
+MADDISON_LA,Latin America (Maddison),1930,2687.6016
+MADDISON_LA,Latin America (Maddison),1940,2984.4153
+MADDISON_LA,Latin America (Maddison),1950,3678.346
+MADDISON_LA,Latin America (Maddison),1960,4698.2524
+MADDISON_LA,Latin America (Maddison),1970,6193.1772
+MADDISON_LA,Latin America (Maddison),1980,8611.507
+MADDISON_LA,Latin America (Maddison),1990,8054.83
+MADDISON_LA,Latin America (Maddison),2000,10132.75
+MADDISON_LA,Latin America (Maddison),2010,13356.442
+MADDISON_LA,Latin America (Maddison),2015,14328.678
+MADDISON_LA,Latin America (Maddison),2016,14074.377
+MADDISON_LA,Latin America (Maddison),2017,14102.67
+MADDISON_LA,Latin America (Maddison),2018,14103.097
+MADDISON_LA,Latin America (Maddison),2019,13957.887
+MADDISON_LA,Latin America (Maddison),2020,12865.496
+MADDISON_LA,Latin America (Maddison),2021,13610.789
+MADDISON_LA,Latin America (Maddison),2022,14028.038
+MADDISON_MENA,Middle East and North Africa (Maddison),1820,885.8996
+MADDISON_MENA,Middle East and North Africa (Maddison),1870,1085.2244
+MADDISON_MENA,Middle East and North Africa (Maddison),1930,1600.0
+MADDISON_MENA,Middle East and North Africa (Maddison),1940,2146.0
+MADDISON_MENA,Middle East and North Africa (Maddison),1950,2287.5552
+MADDISON_MENA,Middle East and North Africa (Maddison),1960,3102.628
+MADDISON_MENA,Middle East and North Africa (Maddison),1970,4790.016
+MADDISON_MENA,Middle East and North Africa (Maddison),1980,6731.1772
+MADDISON_MENA,Middle East and North Africa (Maddison),1990,6431.515
+MADDISON_MENA,Middle East and North Africa (Maddison),2000,9658.656
+MADDISON_MENA,Middle East and North Africa (Maddison),2010,16565.371
+MADDISON_MENA,Middle East and North Africa (Maddison),2015,18401.537
+MADDISON_MENA,Middle East and North Africa (Maddison),2016,18831.977
+MADDISON_MENA,Middle East and North Africa (Maddison),2017,19067.09
+MADDISON_MENA,Middle East and North Africa (Maddison),2018,19221.93
+MADDISON_MENA,Middle East and North Africa (Maddison),2019,19088.29
+MADDISON_MENA,Middle East and North Africa (Maddison),2020,18227.408
+MADDISON_MENA,Middle East and North Africa (Maddison),2021,19162.693
+MADDISON_MENA,Middle East and North Africa (Maddison),2022,19874.799
+MADDISON_SSA,Sub Saharan Africa (Maddison),1820,1188.0
+MADDISON_SSA,Sub Saharan Africa (Maddison),1870,1286.0
+MADDISON_SSA,Sub Saharan Africa (Maddison),1910,1687.8292
+MADDISON_SSA,Sub Saharan Africa (Maddison),1950,1326.6232
+MADDISON_SSA,Sub Saharan Africa (Maddison),1960,1578.2007
+MADDISON_SSA,Sub Saharan Africa (Maddison),1970,1968.3627
+MADDISON_SSA,Sub Saharan Africa (Maddison),1980,2036.6299
+MADDISON_SSA,Sub Saharan Africa (Maddison),1990,1812.6813
+MADDISON_SSA,Sub Saharan Africa (Maddison),2000,2009.1904
+MADDISON_SSA,Sub Saharan Africa (Maddison),2010,3204.6519
+MADDISON_SSA,Sub Saharan Africa (Maddison),2015,3523.8147
+MADDISON_SSA,Sub Saharan Africa (Maddison),2016,3477.2732
+MADDISON_SSA,Sub Saharan Africa (Maddison),2017,3474.0273
+MADDISON_SSA,Sub Saharan Africa (Maddison),2018,3480.8083
+MADDISON_SSA,Sub Saharan Africa (Maddison),2019,3488.1553
+MADDISON_SSA,Sub Saharan Africa (Maddison),2020,3335.987
+MADDISON_SSA,Sub Saharan Africa (Maddison),2021,3398.5784
+MADDISON_SSA,Sub Saharan Africa (Maddison),2022,3436.5957
+MADDISON_SSEA,South and South East Asia (Maddison),1820,919.20123
+MADDISON_SSEA,South and South East Asia (Maddison),1830,934.8959
+MADDISON_SSEA,South and South East Asia (Maddison),1840,938.78986
+MADDISON_SSEA,South and South East Asia (Maddison),1850,926.96014
+MADDISON_SSEA,South and South East Asia (Maddison),1860,888.649
+MADDISON_SSEA,South and South East Asia (Maddison),1870,850.245
+MADDISON_SSEA,South and South East Asia (Maddison),1880,1062.8734
+MADDISON_SSEA,South and South East Asia (Maddison),1890,957.03955
+MADDISON_SSEA,South and South East Asia (Maddison),1900,997.5472
+MADDISON_SSEA,South and South East Asia (Maddison),1910,1144.2612
+MADDISON_SSEA,South and South East Asia (Maddison),1920,1117.5267
+MADDISON_SSEA,South and South East Asia (Maddison),1930,1308.0571
+MADDISON_SSEA,South and South East Asia (Maddison),1940,1261.4373
+MADDISON_SSEA,South and South East Asia (Maddison),1950,1069.7146
+MADDISON_SSEA,South and South East Asia (Maddison),1960,1294.9343
+MADDISON_SSEA,South and South East Asia (Maddison),1970,1545.8779
+MADDISON_SSEA,South and South East Asia (Maddison),1980,1897.4258
+MADDISON_SSEA,South and South East Asia (Maddison),1990,2573.6833
+MADDISON_SSEA,South and South East Asia (Maddison),2000,3427.3994
+MADDISON_SSEA,South and South East Asia (Maddison),2010,5364.828
+MADDISON_SSEA,South and South East Asia (Maddison),2015,6704.329
+MADDISON_SSEA,South and South East Asia (Maddison),2016,7084.0864
+MADDISON_SSEA,South and South East Asia (Maddison),2017,7407.7363
+MADDISON_SSEA,South and South East Asia (Maddison),2018,7778.0244
+MADDISON_SSEA,South and South East Asia (Maddison),2019,8027.9653
+MADDISON_SSEA,South and South East Asia (Maddison),2020,7590.1543
+MADDISON_SSEA,South and South East Asia (Maddison),2021,7983.717
+MADDISON_SSEA,South and South East Asia (Maddison),2022,8377.074
+MADDISON_WE,Western Europe (Maddison),1820,2170.7048
+MADDISON_WE,Western Europe (Maddison),1830,2314.693
+MADDISON_WE,Western Europe (Maddison),1840,2528.1648
+MADDISON_WE,Western Europe (Maddison),1850,2670.193
+MADDISON_WE,Western Europe (Maddison),1860,3028.8774
+MADDISON_WE,Western Europe (Maddison),1870,3287.7605
+MADDISON_WE,Western Europe (Maddison),1880,3584.9082
+MADDISON_WE,Western Europe (Maddison),1890,4079.0337
+MADDISON_WE,Western Europe (Maddison),1900,4724.0073
+MADDISON_WE,Western Europe (Maddison),1910,5121.3467
+MADDISON_WE,Western Europe (Maddison),1920,4869.033
+MADDISON_WE,Western Europe (Maddison),1930,6389.672
+MADDISON_WE,Western Europe (Maddison),1940,7160.773
+MADDISON_WE,Western Europe (Maddison),1950,7239.914
+MADDISON_WE,Western Europe (Maddison),1960,10928.713
+MADDISON_WE,Western Europe (Maddison),1970,16096.743
+MADDISON_WE,Western Europe (Maddison),1980,20870.26
+MADDISON_WE,Western Europe (Maddison),1990,25367.219
+MADDISON_WE,Western Europe (Maddison),2000,32593.166
+MADDISON_WE,Western Europe (Maddison),2010,37420.33
+MADDISON_WE,Western Europe (Maddison),2015,38740.285
+MADDISON_WE,Western Europe (Maddison),2016,39299.83
+MADDISON_WE,Western Europe (Maddison),2017,40116.637
+MADDISON_WE,Western Europe (Maddison),2018,40640.984
+MADDISON_WE,Western Europe (Maddison),2019,41090.758
+MADDISON_WE,Western Europe (Maddison),2020,38162.535
+MADDISON_WE,Western Europe (Maddison),2021,40164.14
+MADDISON_WE,Western Europe (Maddison),2022,41323.023
+MADDISON_WO,Western offshoots (Maddison),1820,2513.0454
+MADDISON_WO,Western offshoots (Maddison),1830,2886.7632
+MADDISON_WO,Western offshoots (Maddison),1840,3167.8643
+MADDISON_WO,Western offshoots (Maddison),1850,3474.4102
+MADDISON_WO,Western offshoots (Maddison),1860,4214.441
+MADDISON_WO,Western offshoots (Maddison),1870,4647.454
+MADDISON_WO,Western offshoots (Maddison),1880,6019.124
+MADDISON_WO,Western offshoots (Maddison),1890,6480.9556
+MADDISON_WO,Western offshoots (Maddison),1900,7740.8506
+MADDISON_WO,Western offshoots (Maddison),1910,9354.691
+MADDISON_WO,Western offshoots (Maddison),1920,9741.423
+MADDISON_WO,Western offshoots (Maddison),1930,10297.123
+MADDISON_WO,Western offshoots (Maddison),1940,11620.501
+MADDISON_WO,Western offshoots (Maddison),1950,14773.206
+MADDISON_WO,Western offshoots (Maddison),1960,17471.514
+MADDISON_WO,Western offshoots (Maddison),1970,23209.65
+MADDISON_WO,Western offshoots (Maddison),1980,28786.756
+MADDISON_WO,Western offshoots (Maddison),1990,35619.383
+MADDISON_WO,Western offshoots (Maddison),2000,44321.316
+MADDISON_WO,Western offshoots (Maddison),2010,48083.18
+MADDISON_WO,Western offshoots (Maddison),2015,51453.055
+MADDISON_WO,Western offshoots (Maddison),2016,51890.56
+MADDISON_WO,Western offshoots (Maddison),2017,52692.227
+MADDISON_WO,Western offshoots (Maddison),2018,53866.645
+MADDISON_WO,Western offshoots (Maddison),2019,54730.81
+MADDISON_WO,Western offshoots (Maddison),2020,52617.65
+MADDISON_WO,Western offshoots (Maddison),2021,55576.02
+MADDISON_WO,Western offshoots (Maddison),2022,56567.887
 MAR,Morocco,1820,685.0
 MAR,Morocco,1870,897.0
 MAR,Morocco,1913,1132.0
