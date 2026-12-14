@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T23:58Z",
+ "fetched_at": "2026-12-14T07:26Z",
  "indicators": [
   {
    "name": "gdp_per_capita_usd",
@@ -290,10 +290,10 @@
    "column": "hdi__sex_total",
    "unit": "index",
    "unit_note": "",
-   "rows": 5940,
+   "rows": 6365,
    "years": [
     1990,
-    2023
+    2025
    ],
    "url": "https://ourworldindata.org/grapher/human-development-index"
   },
